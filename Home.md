@@ -6,3 +6,6 @@ Have some information on planned implementations of certain components:
 * [Interfaces](.\Components\Interfaces.md)
 * [Scripts](.\Components\Scripts.md)
 
+Also information on how Jobs will run:
+
+* [StartingJobs](.\Process\StartingJobs.md)
