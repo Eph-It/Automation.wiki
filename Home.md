@@ -3,9 +3,9 @@ Welcome to the Automation wiki!
 Have some information on planned implementations of certain components:
 
 * [Automations](./Automations)
-* [Interfaces](.\Components\Interfaces.md)
-* [Scripts](.\Components\Scripts.md)
+* [Interfaces](./Interfaces)
+* [Scripts](./Scripts)
 
 Also information on how Jobs will run:
 
-* [StartingJobs](.\Process\StartingJobs.md)
+* [StartingJobs](./StartingJobs)
